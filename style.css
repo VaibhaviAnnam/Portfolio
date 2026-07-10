@@ -512,22 +512,32 @@ a {
 }
 
 /* ---------- Skills ---------- */
-.skills-grid,
-.cert-grid {
+.skills-grid{
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  gap: 30px;
+  margin-top: 60px;
+}
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-top: 60px;
 }
 
 .skill-card,
 .cert-card,
-.project-card {
-  border: 1px solid var(--line);
-  border-radius: 24px;
-  padding: 26px;
-  background: linear-gradient(180deg, rgba(255,255,255,.095), rgba(255,255,255,.045));
-  backdrop-filter: blur(18px);
-  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+.project-card{
+   /* background:#241c32;*/
+   box-shadow: 0 28px 90px rgba(34, 211, 238, .1);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:35px;
+    min-height:220px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    transition:.3s;
 }
 
 .skill-card:hover,
@@ -838,4 +848,54 @@ a {
   flex-wrap: wrap;
   margin-top: auto;
   padding-top: 16px;
+}
+.cert-icon{
+
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+
+    background:rgba(0,217,255,.12);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#33d9ff;
+
+    font-size:22px;
+
+    margin-bottom:18px;
+
+}
+
+.cert-icon.coding{
+
+    background:rgba(120,120,255,.15);
+
+    color:#8ea2ff;
+
+}
+
+.cert-provider{
+
+    display:inline-block;
+
+    padding:5px 12px;
+
+    margin-bottom:16px;
+
+    border-radius:999px;
+
+    background:rgba(0,217,255,.12);
+
+    color:#33d9ff;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
 }
